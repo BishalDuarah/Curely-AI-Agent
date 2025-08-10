@@ -1,0 +1,14 @@
+[project]
+name = "curely-ai-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.116.1",
+    "pydantic>=2.11.7",
+    "requests>=2.32.4",
+    "streamlit>=1.48.0",
+    "twilio>=9.7.0",
+    "uvicorn>=0.35.0",
+]
